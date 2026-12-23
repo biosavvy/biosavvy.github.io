@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://biosavvy.github.io/how-we-review.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BioSavvy">
+  <meta property="og:title" content="How We Review Products | BioSavvy">
+  <meta property="og:description" content="How BioSavvy selects, evaluates, and ranks health and wellness products: our criteria, scoring, price checks, corrections policy, and what we do not claim.">
+  <meta property="og:url" content="https://biosavvy.github.io/how-we-review.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How We Review Products | BioSavvy">
+  <meta name="twitter:description" content="How BioSavvy selects, evaluates, and ranks health and wellness products: our criteria, scoring, price checks, corrections policy, and what we do not claim.">
+  <title>How We Review Products | BioSavvy</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"How We Review Products","url":"https://biosavvy.github.io/how-we-review.html","description":"How BioSavvy selects, evaluates, and ranks health and wellness products: our criteria, scoring, price checks, corrections policy, and what we do not claim.","isPartOf":{"@type":"WebSite","name":"BioSavvy","url":"https://biosavvy.github.io/"},"about":{"@type":"Thing","name":"Product review methodology"},"author":{"@type":"Organization","name":"BioSavvy Editorial Team","url":"https://biosavvy.github.io/author.html"},"datePublished":"2026-12-23","dateModified":"2026-12-23"}</script>
+  <meta name="description" content="How BioSavvy selects, evaluates, and ranks health and wellness products: our criteria, scoring, price checks, corrections policy, and what we do not claim.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --primary: #1B6B4A;
+      --primary-dark: #134E34;
+      --primary-light: #E8F5EE;
+      --accent: #F59E0B;
+      --accent-dark: #D97706;
+      --text: #1F2937;
+      --text-light: #6B7280;
+      --text-muted: #9CA3AF;
+      --bg: #FAFBFC;
+      --white: #FFFFFF;
+      --border: #E5E7EB;
+      --border-light: #F3F4F6;
+      --success: #10B981;
+      --danger: #EF4444;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+      --shadow: 0 2px 8px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.10);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ---------- HEADER / LOGO BAR ---------- */
+    .logo-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-sm);
+    }
+    .logo-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+    .logo-icon {
+      font-size: 1.5rem;
+    }
+    .logo-bar nav {
+      display: flex;
+      gap: 28px;
+    }
+    .logo-bar nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.15s;
+    }
+    .logo-bar nav a:hover { color: var(--primary); }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      background: linear-gradient(135deg, #0D3B26 0%, var(--primary) 45%, #134E34 100%);
+      color: var(--white);
+      padding: 70px 0 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(245,158,11,0.18) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -40%;
+      left: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      color: var(--white);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border: 1px solid rgba(255,255,255,0.2);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+      max-width: 800px;
+    }
+    .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.88);
+      max-width: 700px;
+      margin-bottom: 26px;
+      line-height: 1.55;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.75);
+    }
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero-meta-item .dot {
+      width: 4px;
+      height: 4px;
+      background: rgba(255,255,255,0.4);
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ---------- INTRO ---------- */
+    .intro {
+      padding: 50px 0 30px;
+    }
+    .intro p {
+      font-size: 1.08rem;
+      color: var(--text-light);
+      max-width: 780px;
+      margin-bottom: 16px;
+    }
+    .intro strong { color: var(--text); }
+
+    /* ---------- QUICK COMPARISON TABLE ---------- */
+    .comparison-section {
+      padding: 30px 0 50px;
+    }
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .section-subtitle {
+      color: var(--text-light);
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+    .comparison-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      background: var(--white);
+      border: 1px solid var(--border);
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+      font-size: 0.95rem;
+    }
+    .comparison-table thead {
+      background: var(--accent);
+      color: var(--white);
+    }
+    .comparison-table th {
+      text-align: left;
+      padding: 14px 18px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .comparison-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: middle;
+    }
+    .comparison-table tr:nth-child(even) td {
+      background: #F9FAFB;
+    }
+    .comparison-table tr.top-pick td {
+      background: #FEF9E7;
+    }
+    .comparison-table tr.top-pick:hover td {
+      background: #FEF3C7;
+    }
+    .comparison-table tr:hover td {
+      background: #F3F4F6;
+    }
+    .product-name-cell {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .product-name-cell .emoji {
+      font-size: 1.4rem;
+    }
+    .stars-cell {
+      color: var(--accent);
+      letter-spacing: 1px;
+      font-size: 1rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge-gold {
+      background: linear-gradient(135deg, #F59E0B, #D97706);
+      color: var(--white);
+    }
+    .badge-silver {
+      background: linear-gradient(135deg, #9CA3AF, #6B7280);
+      color: var(--white);
+    }
+    .badge-bronze {
+      background: linear-gradient(135deg, #D97706, #92400E);
+      color: var(--white);
+    }
+    .badge-green {
+      background: linear-gradient(135deg, #10B981, #059669);
+      color: var(--white);
+    }
+    .price-cell {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 1rem;
+    }
+    .discount-tag {
+      display: inline-block;
+      background: var(--danger);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* ---------- PRODUCT CARDS ---------- */
+    .products-section {
+      padding: 30px 0 60px;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 32px;
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Unique gradient headers per product */
+    .product-card.product-1 .card-header { background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%); }
+    .product-card.product-2 .card-header { background: linear-gradient(135deg, #8B5CF6 0%, #6D28D9 100%); }
+    .product-card.product-3 .card-header { background: linear-gradient(135deg, #14B8A6 0%, #0F766E 100%); }
+    .product-card.product-4 .card-header { background: linear-gradient(135deg, #F97316 0%, #C2410C 100%); }
+    .product-card.product-5 .card-header { background: linear-gradient(135deg, #EAB308 0%, #A16207 100%); }
+
+    .card-header {
+      color: var(--white);
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .card-header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .card-emoji {
+      font-size: 2.5rem;
+      line-height: 1;
+    }
+    .card-header h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .card-header .card-rank {
+      font-size: 0.82rem;
+      opacity: 0.85;
+      font-weight: 500;
+    }
+    .card-header-right {
+      text-align: right;
+    }
+    .card-price {
+      font-size: 1.8rem;
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .card-price-note {
+      font-size: 0.78rem;
+      opacity: 0.85;
+    }
+    .card-badge-row {
+      padding: 0 28px;
+      margin-top: -14px;
+      margin-bottom: 14px;
+      position: relative;
+      z-index: 2;
+    }
+    .card-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      box-shadow: var(--shadow);
+    }
+
+    .card-body {
+      padding: 10px 28px 28px;
+    }
+    .card-rating-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .stars {
+      color: var(--accent);
+      font-size: 1.15rem;
+      letter-spacing: 2px;
+    }
+    .rating-text {
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+
+    .card-product-image {
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto 22px;
+      display: block;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+    }
+    .card-product-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--radius-sm);
+    }
+
+    .card-description {
+      color: var(--text-light);
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+      line-height: 1.65;
+    }
+
+    /* Key Specs Grid */
+    .specs-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .spec-item {
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+    .spec-item .spec-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+    .spec-item .spec-value {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Pros / Cons */
+    .pros-cons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 560px) {
+      .pros-cons { grid-template-columns: 1fr; }
+    }
+    .pros, .cons {
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+    }
+    .pros { border-left: 3px solid var(--success); }
+    .cons { border-left: 3px solid var(--danger); }
+    .pros h4, .cons h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .pros h4 { color: var(--success); }
+    .cons h4 { color: var(--danger); }
+    .pros ul, .cons ul {
+      list-style: none;
+    }
+    .pros li, .cons li {
+      font-size: 0.92rem;
+      color: var(--text);
+      padding: 4px 0 4px 22px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .pros li::before {
+      content: '\2705';
+      position: absolute;
+      left: 0;
+      font-size: 0.85rem;
+    }
+    .cons li::before {
+      content: '\274C';
+      position: absolute;
+      left: 0;
+      font-size: 0.85rem;
+    }
+
+    /* CTA Button */
+    .cta-btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: var(--white);
+      text-decoration: none;
+      padding: 14px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.01em;
+      transition: background 0.15s, transform 0.15s;
+      border: none;
+      cursor: pointer;
+    }
+    .cta-btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    /* ---------- SCIENCE / INFO BOX ---------- */
+    .science-section {
+      padding: 20px 0 50px;
+    }
+    .science-box {
+      background: linear-gradient(135deg, #E8F5EE 0%, #D1FAE5 100%);
+      border: 1px solid #A7D9BC;
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 32px 34px;
+    }
+    .science-box h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+    .science-box .science-tag {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      font-size: 0.7rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .science-box p {
+      color: #1F4D36;
+      font-size: 0.98rem;
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+    .science-box p:last-child { margin-bottom: 0; }
+    .science-box ul {
+      color: #1F4D36;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin: 10px 0 0 20px;
+      padding: 0;
+    }
+    .science-box ul li {
+      margin-bottom: 6px;
+    }
+
+    /* ---------- BUYING GUIDE ---------- */
+    .guide-section {
+      padding: 20px 0 50px;
+    }
+    .guide-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 34px;
+      box-shadow: var(--shadow);
+    }
+    .guide-card h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+    .guide-card .guide-intro {
+      color: var(--text-light);
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+    }
+    .guide-factors {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .factor {
+      background: var(--bg);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 20px 22px;
+    }
+    .factor-emoji {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .factor h4 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .factor p {
+      color: var(--text-light);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-section {
+      padding: 20px 0 60px;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .faq-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .faq-item p {
+      color: var(--text-light);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    /* ---------- VERDICT ---------- */
+    .verdict-section {
+      padding: 20px 0 60px;
+    }
+    .verdict-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .verdict-header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: var(--white);
+      padding: 24px 32px;
+    }
+    .verdict-header h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .verdict-header p {
+      color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+    .verdict-body {
+      padding: 28px 32px;
+    }
+    .verdict-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .verdict-item:last-child { border-bottom: none; }
+    .verdict-emoji {
+      font-size: 1.8rem;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .verdict-item h5 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .verdict-item p {
+      color: var(--text-light);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #0F2A1F;
+      color: rgba(255,255,255,0.7);
+      padding: 40px 0 30px;
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+    .footer-brand .logo {
+      color: var(--white);
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+    .footer-brand p {
+      max-width: 320px;
+      line-height: 1.6;
+    }
+    .footer-links h5, .footer-legal h5 {
+      color: var(--white);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+    .footer-links ul, .footer-legal ul {
+      list-style: none;
+    }
+    .footer-links li, .footer-legal li {
+      margin-bottom: 8px;
+    }
+    .footer-links a, .footer-legal a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-links a:hover, .footer-legal a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.5);
+    }
+    .footer-disclaimer {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 640px) {
+      .hero { padding: 35px 0 30px; }
+      .card-header { padding: 20px 20px; }
+      .card-body { padding: 8px 20px 18px; }
+      .card-badge-row { padding: 0 20px; }
+      .card-emoji { font-size: 2rem; }
+      .card-header h2 { font-size: 1.2rem; }
+      .card-price { font-size: 1.5rem; }
+      .science-box, .guide-card, .verdict-body, .verdict-header { padding-left: 22px; padding-right: 22px; }
+      .logo-bar nav { gap: 18px; }
+      .logo-bar nav a { font-size: 0.88rem; }
+      .section-title { font-size: 1.5rem; }
+    }
+  
+  /* ======= ENRICHED LAYOUT — 2-col products + quick nav ======= */
+  .product-card.product-6 .card-header,
+  .product-card.product-7 .card-header,
+  .product-card.product-8 .card-header,
+  .product-card.product-9 .card-header,
+  .product-card.product-10 .card-header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  }
+
+
+
+  .trust-strip {
+    background: linear-gradient(135deg, var(--primary-light) 0%, var(--white) 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    font-weight: 500;
+  }
+  .trust-icon { font-size: 1.5rem; }
+
+  .quick-tips-section { padding: 0 0 20px; }
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .tips-grid .tip-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .tip-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    text-align: center;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .tip-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .tip-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .tip-card h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text);
+  }
+  .tip-card p {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    line-height: 1.5;
+  }
+
+  .back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .back-to-top:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    .trust-strip { grid-template-columns: 1fr; }
+    .tips-grid { grid-template-columns: 1fr; }
+  }
+
+  </style>
+
+ <meta property="og:image" content="https://biosavvy.github.io/images/S09f9b2b7689642c580f909dd6df6ce3cN.jpg">
+
+ <meta name="twitter:image" content="https://biosavvy.github.io/images/S09f9b2b7689642c580f909dd6df6ce3cN.jpg">
+ 
+  <style>
+    .method-wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    .method-lead { font-size: 1.08rem; color: #374151; line-height: 1.8; margin-bottom: 20px; }
+    .method-wrap h2 { font-size: 1.45rem; color: var(--text); margin: 40px 0 12px; line-height: 1.3; }
+    .method-wrap h3 { font-size: 1.05rem; color: var(--text); margin: 22px 0 8px; }
+    .method-wrap p, .method-wrap li { color: #374151; line-height: 1.75; font-size: 1rem; }
+    .method-wrap ul { padding-left: 1.25rem; margin: 8px 0 16px; }
+    .method-wrap li { margin-bottom: 6px; }
+    .method-note { background: var(--primary-light); border-left: 4px solid var(--primary); padding: 16px 18px; border-radius: 8px; margin: 22px 0; }
+    .method-note p { margin: 0; }
+    .method-table { width: 100%; border-collapse: collapse; margin: 16px 0 10px; font-size: 0.95rem; }
+    .method-table th, .method-table td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    .method-table th { background: var(--primary-light); color: var(--primary-dark); }
+    .method-table td:last-child { white-space: nowrap; font-weight: 600; color: var(--primary-dark); }
+    .method-small { font-size: 0.88rem !important; color: var(--text-light) !important; }
+    @media (max-width: 640px) { .method-table { font-size: 0.84rem; } .method-table th, .method-table td { padding: 8px; } .method-wrap { padding: 32px 16px 56px; } }
+  </style>
+
+</head>
+<body>
+
+<header class="logo-bar">
+  <div class="container logo-bar-inner">
+    <a href="index.html" class="logo">
+      <img class="logo-icon" src="images/dna-logo.png" alt="" width="28" height="28">
+      <span>BioSavvy</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#reviews">Reviews</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-content">
+    <span class="hero-badge">&#x1F52C; Our Standards</span>
+    <h1>How We Review Products</h1>
+    <p class="hero-subtitle">Specifications, verified buyer feedback, and transparent scoring &mdash; no paid placement, no invented testing claims.</p>
+    <div class="hero-meta">
+      <span class="hero-meta-item">&#x270D;&#xFE0F; By <a href="author.html" style="color:inherit;text-decoration:underline;">BioSavvy Editorial Team</a></span>
+      <span class="hero-meta-item"><span class="dot"></span></span>
+      <span class="hero-meta-item">&#x1F4C5; December 23, 2026</span>
+      <span class="hero-meta-item"><span class="dot"></span></span>
+      <span class="hero-meta-item">&#x23F1; 6 min read</span>
+      <span class="hero-meta-item"><span class="dot"></span></span>
+      <span class="hero-meta-item">&#x1F4CB; Editorial Standards</span>
+    </div>
+  </div>
+</section>
+
+<main class="method-wrap">
+  <p class="method-lead">BioSavvy is an independent, reader-supported review site. We may earn a commission when you buy through links on our pages, but that never determines which products we recommend or how we rank them. This page explains exactly how we select products, what we evaluate, and what we do not claim.</p>
+
+  <div class="method-note"><p><strong>Short version:</strong> we compare products using manufacturer specifications, verified buyer feedback, and clear criteria. We do not claim lab or hands-on testing unless a page explicitly says so.</p></div>
+
+  <h2>1. What we do &mdash; and what we don't</h2>
+  <h3>What we do</h3>
+  <ul>
+    <li>Collect and normalize manufacturer specifications so products can be compared on the same terms.</li>
+    <li>Review verified buyer feedback and order history on marketplace listings to gauge real-world reliability.</li>
+    <li>Check basic safety, certification, and seller-reliability signals before recommending a product.</li>
+    <li>Compare the price a reader would actually pay, including current discounts and shipping considerations.</li>
+    <li>Re-check pages when prices, availability, or product versions change.</li>
+  </ul>
+  <h3>What we don't do</h3>
+  <ul>
+    <li>We do not claim laboratory or hands-on testing unless the article explicitly says we performed it.</li>
+    <li>We do not invent credentials, awards, test data, or expert identities.</li>
+    <li>We do not accept payment for a ranking, a badge, or a place in a buying guide.</li>
+    <li>We do not recommend a product we have not compared against alternatives in the same category.</li>
+  </ul>
+
+  <h2>2. How we select products</h2>
+  <ul>
+    <li><strong>Market scan:</strong> we review the listings, specifications, and buyer discussions available for a product category.</li>
+    <li><strong>Availability:</strong> we prioritize products that can actually be shipped to readers in the US, UK, Canada, and Australia.</li>
+    <li><strong>Evidence threshold:</strong> we look for enough verified orders and reviews to judge reliability; listings with no sales history need a clear reason to be included.</li>
+    <li><strong>Use-case coverage:</strong> we aim to cover distinct needs and price bands &mdash; best overall, best value, and best budget &mdash; rather than five near-identical products.</li>
+    <li><strong>Exclusions:</strong> recalled products, unsafe electrical designs, and listings with misleading health claims are excluded.</li>
+  </ul>
+
+  <h2>3. What we evaluate</h2>
+  <p>Every category uses the same five criteria, weighted for what matters most to a buyer. The exact evidence differs by product type.</p>
+  <table class="method-table">
+    <thead><tr><th>Criterion</th><th>What we check</th><th>Weight</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Performance</strong></td><td>Motor or mechanism class, settings, output, battery or heat performance, included attachments and accessories.</td><td>30%</td></tr>
+      <tr><td><strong>Build quality</strong></td><td>Materials, construction, warranty terms, and durability patterns reported by verified buyers.</td><td>25%</td></tr>
+      <tr><td><strong>Safety</strong></td><td>Certifications, electrical safety, contraindications, and seller reliability.</td><td>20%</td></tr>
+      <tr><td><strong>Value</strong></td><td>Real discounted price against the specification and feature set, plus ongoing costs such as consumables.</td><td>15%</td></tr>
+      <tr><td><strong>Availability &amp; support</strong></td><td>Shipping to target countries, return options, and seller rating.</td><td>10%</td></tr>
+    </tbody>
+  </table>
+  <p class="method-small">Weights are indicative and can vary by category. A product that fails a safety check is excluded regardless of its score.</p>
+
+  <h2>4. How we score and rank</h2>
+  <ul>
+    <li>Each product receives a weighted score, then we assign badges such as <strong>Best Overall</strong>, <strong>Best Value</strong>, and <strong>Best Budget</strong>.</li>
+    <li>&ldquo;Best&rdquo; is always relative to our criteria and the price band &mdash; it is not an absolute claim about every product on the market.</li>
+    <li>We show the price and discount we observed at publication. Prices change, and the retailer's checkout price is the one that applies.</li>
+    <li>Rankings can change when a product is updated, becomes unavailable, or a better alternative appears. Material changes are noted on the page.</li>
+  </ul>
+
+  <h2>5. Prices, availability, and discounts</h2>
+  <ul>
+    <li>Prices are checked at publication and may change without notice.</li>
+    <li>We do not create artificial &ldquo;was&rdquo; prices; discounts are shown as the seller presented them at the time of writing.</li>
+    <li>If a recommended product becomes unavailable, we update the article or replace the pick.</li>
+    <li>Shipping times, customs fees, and return terms are set by the seller, not by BioSavvy.</li>
+  </ul>
+
+  <h2>6. Corrections and updates</h2>
+  <p>Every article shows a publication date and a last-updated date. If you find a factual error, a broken link, or an outdated price, please tell us through our <a href="contact.html">contact page</a>. We correct factual errors and note material changes rather than silently rewriting a ranking.</p>
+
+  <h2>7. Independence and affiliate disclosure</h2>
+  <p>Some links on this site are affiliate links. If you buy through them, we may earn a commission at no additional cost to you. Commissions do not influence which products we select, how we score them, or where they appear. We do not sell sponsored rankings or paid &ldquo;best of&rdquo; placements. Read our full <a href="affiliate-disclosure.html">affiliate disclosure</a>.</p>
+
+  <h2>8. Medical disclaimer</h2>
+  <p>BioSavvy publishes informational content, not medical advice. Wellness devices are not treatments for medical conditions. Consult a qualified healthcare professional before using a device if you are pregnant, have an implanted medical device, or have an existing injury or health condition.</p>
+
+  <h2>9. Contact and feedback</h2>
+  <p>Questions about our process, a correction, or a product suggestion? Use the <a href="contact.html">contact page</a> or read our <a href="editorial-policy.html">editorial policy</a>.</p>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-disclaimer">&#x26A0;&#xFE0F; <strong>Disclaimer:</strong> This page describes our editorial process and is for informational purposes only. It does not constitute medical or health advice. Product specifications and prices are subject to change; always verify details with the seller before buying.</div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <img class="logo-icon" src="images/dna-logo.png" alt="" width="28" height="28">
+          <span>BioSavvy</span>
+        </a>
+        <p>Data-driven health product reviews. We analyze the specs so you don't have to.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="how-we-review.html">How We Review</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 BioSavvy. All rights reserved. Prices and availability are accurate as of the date of publication and may change.
+    </div>
+  </div>
+</footer>
+
+
+<!-- Back to top button -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">&#x2191;</button>
+<script>
+(function() {
+  var btt = document.getElementById('backToTop');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 500) { btt.classList.add('visible'); }
+    else { btt.classList.remove('visible'); }
+  });
+})();
+</script>
+
+</body>
+</html>
